@@ -4,8 +4,8 @@ import json
 
 from mplsoccer import VerticalPitch
 
-st.title("Euros 2024 Shot Map")
-st.subheader("Filter to any team/ to see all of their shots taken!")
+st.title("Mapa de chutes da Euro Copa 2024")
+st.subheader("Filtre por qualquer equipe e em seguida pelo jogador, para ver todos os arremessos que ele realizou!")
 
 df = pd.read_csv("euros_2024_shot_map.csv")
 df = df[df['type'] == 'Shot'].reset_index(drop=True) 
